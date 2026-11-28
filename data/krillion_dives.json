@@ -1,5 +1,506 @@
 [
  {
+  "n": 136,
+  "date": "2026-11-28",
+  "prompts": [
+   {
+    "q": "Name a green fruit or vegetable",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 8077,
+      "picks": [
+       "#86 avocado",
+       "034 avocado",
+       "102 avocado",
+       "1392 avocado",
+       "22-32 RZ cucumber",
+       "22-35 RZ cucumber",
+       "22-64 RZ cucumber",
+       "3-1-1 avocado",
+       "3X Black Jack watermelon",
+       "5-552 avocado"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 215,
+      "picks": [
+       "Acorn squash",
+       "Alfalfa sprouts",
+       "Aloe vera",
+       "Amaranth greens",
+       "Amaranth leaves",
+       "Anaheim pepper",
+       "Armenian cucumber",
+       "Arugula",
+       "Ash gourd",
+       "Asian greens"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 26,
+      "picks": [
+       "Artichoke",
+       "Asparagus",
+       "Basil",
+       "Brussels sprouts",
+       "Cilantro",
+       "Collard greens",
+       "Edamame",
+       "Gherkin",
+       "Granny Smith apple",
+       "Green bell pepper"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Avocado",
+       "Broccoli",
+       "Celery",
+       "Cucumber",
+       "Green apple",
+       "Green bean",
+       "Kiwi",
+       "Lettuce",
+       "Lime",
+       "Pea"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a city in South America, Central America, Mexico, or the Caribbean (towns count too)",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 46405,
+      "picks": [
+       "1.º de Enero",
+       "10 de Abril",
+       "10 de Agosto",
+       "11 de Noviembre",
+       "12 de Diciembre",
+       "12 de Julio",
+       "12 de Octubre",
+       "12th Street",
+       "13 de Abril",
+       "13 de Mayo"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 242,
+      "picks": [
+       "Acapulco",
+       "Aguadilla",
+       "Aguas Calientes",
+       "Aguascalientes",
+       "Antigua Guatemala",
+       "Antofagasta",
+       "Arecibo",
+       "Arequipa",
+       "Asunción",
+       "Bahia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 22,
+      "picks": [
+       "Bogotá",
+       "Brasília",
+       "Cabo San Lucas",
+       "Cancún",
+       "Caracas",
+       "Cartagena",
+       "Guadalajara",
+       "Guatemala City",
+       "Havana",
+       "Kingston"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Buenos Aires",
+       "Mexico City",
+       "Rio de Janeiro"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a musician who has passed away and still has at least 1 million monthly listeners on Spotify",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 1677,
+      "picks": [
+       "6 Dogs",
+       "A. J. Pero",
+       "Aadesh Shrivastava",
+       "Aaron Huffman",
+       "Aaron Wilkinson",
+       "Abdul \"Duke\" Fakir",
+       "Adam Schlesinger",
+       "Adán Rodríguez",
+       "Adoniran Barbosa",
+       "Adrián Cionco"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 357,
+      "picks": [
+       "Ace Frehley",
+       "Al Jarreau",
+       "Alice Coltrane",
+       "Andy Gibb",
+       "Andy Taylor",
+       "Andy Williams",
+       "Angela Lansbury",
+       "Angie Stone",
+       "Antonín Dvořák",
+       "Antonio Aguilar"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 44,
+      "picks": [
+       "Aaliyah",
+       "Amy Winehouse",
+       "Aretha Franklin",
+       "Avicii",
+       "Bob Marley",
+       "Buddy Holly",
+       "Chester Bennington",
+       "David Bowie",
+       "DMX",
+       "Dolly Parton"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "2Pac",
+       "Elvis Presley"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a player who won a league title in the NBA, Premier League, La Liga, AFL, or IPL (women’s equivalents count too)",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 5446,
+      "picks": [
+       "Aaliyah Nye",
+       "Aaron Finch",
+       "Aaron Henneman",
+       "Aaron Keating",
+       "Aaron Shattock",
+       "Aaron Wiggins",
+       "Aasta O'Connor",
+       "Abbey Holmes",
+       "Abbie Ballard",
+       "Abbie McManus"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 580,
+      "picks": [
+       "A.C. Green",
+       "A'ja Wilson",
+       "Aaron Gordon",
+       "Adam Gilchrist",
+       "Adam Johnson",
+       "Adam Lallana",
+       "Adam Morrison",
+       "Adam Simpson",
+       "Aitana Bonmatí",
+       "Ajinkya Rahane"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 128,
+      "picks": [
+       "Adam Goodes",
+       "Alan Shearer",
+       "Alfredo Di Stéfano",
+       "Andrés Iniesta",
+       "Anthony Davis",
+       "Bernardo Silva",
+       "Bill Russell",
+       "Bukayo Saka",
+       "Carles Puyol",
+       "Cesc Fàbregas"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 11,
+      "picks": [
+       "Cristiano Ronaldo",
+       "David Beckham",
+       "Erling Haaland",
+       "Kobe Bryant",
+       "Lamine Yamal",
+       "LeBron James",
+       "Lionel Messi",
+       "Michael Jordan",
+       "Mohamed Salah",
+       "Neymar"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a first-person shooter game",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 10853,
+      "picks": [
+       "¡Conchazumanga!",
+       "¡Zombies!: Faulty Towers",
+       ".38 Ambush Alley",
+       ".kkrieger",
+       "'94",
+       "'Member the Alamo?",
+       "+1 DMG FPS",
+       ">SYS//PURGE_",
+       "00 Duke",
+       "007 Legends"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 307,
+      "picks": [
+       "Aimlabs",
+       "Alien vs Predator (1994)",
+       "Aliens vs. Predator (2010)",
+       "Aliens: Colonial Marines",
+       "America's Army",
+       "Apex Legends Mobile",
+       "Area 51",
+       "Arena Breakout",
+       "Arena Breakout: Infinite",
+       "Arizona Sunshine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 70,
+      "picks": [
+       "Apex Legends",
+       "Battlefield 1",
+       "Battlefield 3",
+       "Battlefield 4",
+       "Battlefield 6",
+       "BioShock",
+       "BioShock 2",
+       "BioShock Infinite",
+       "Borderlands",
+       "Borderlands 2"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Call of Duty",
+       "Counter-Strike",
+       "Doom"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a protagonist from a book that sold at least 500,000 copies (no manga)",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 13466,
+      "picks": [
+       "'Erbert",
+       "'Ntoni Malavoglia",
+       "103,683rd",
+       "327th (ant)",
+       "56th (ant)",
+       "A (Every Day)",
+       "A Kiong",
+       "A Square",
+       "A. J. Fikry",
+       "A. J. Raffles"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 1274,
+      "picks": [
+       "50 Cent",
+       "A. P. J. Abdul Kalam",
+       "Aang",
+       "Aaron Burr",
+       "Aaron Warner",
+       "Abraham",
+       "Abraham Lincoln",
+       "Abraham Van Helsing",
+       "Achilles",
+       "Ada Twist"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 88,
+      "picks": [
+       "Alice",
+       "Amelia Bedelia",
+       "Anastasia Steele",
+       "Annabeth Chase",
+       "Anne Frank",
+       "Aragorn",
+       "Artemis Fowl",
+       "Bella Swan",
+       "Bilbo Baggins",
+       "Black Beauty"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Harry Potter",
+       "Katniss Everdeen"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a term from astrology",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 11205,
+      "picks": [
+       "'Utarid",
+       "1 Crocodile trecena",
+       "1 Death trecena",
+       "1 Deer trecena",
+       "1 Dog trecena",
+       "1 Eagle trecena",
+       "1 Flint trecena",
+       "1 Flower trecena",
+       "1 Grass trecena",
+       "1 House trecena"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 252,
+      "picks": [
+       "Age of Aquarius",
+       "Air",
+       "Amavasya",
+       "Aquarius season",
+       "Aries season",
+       "Ascendant ruler",
+       "Ashtakoota",
+       "Aspect",
+       "Asteroid",
+       "Astro twin"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 75,
+      "picks": [
+       "Air sign",
+       "Aquarius moon",
+       "Aquarius rising",
+       "Aquarius sun",
+       "Aries moon",
+       "Aries rising",
+       "Aries sun",
+       "Ascendant",
+       "Astrologer",
+       "Astrology"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 14,
+      "picks": [
+       "Aquarius",
+       "Aries",
+       "Cancer",
+       "Capricorn",
+       "Gemini",
+       "Horoscope",
+       "Leo",
+       "Libra",
+       "Pisces",
+       "Sagittarius"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 135,
   "date": "2026-11-27",
   "prompts": [
