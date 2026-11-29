@@ -1,5 +1,493 @@
 [
  {
+  "n": 137,
+  "date": "2026-11-29",
+  "prompts": [
+   {
+    "q": "Name a living reptile",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 13306,
+      "picks": [
+       "Aaron Bauer's Bent-toed Gecko",
+       "Aaron Bauer's Gecko",
+       "Aaron Bauer's Rock Gecko",
+       "Abacaba Tepui Anole",
+       "Abaco Island Boa",
+       "Abbott's anglehead lizard",
+       "Abbott's Day Gecko",
+       "Abd al Kuri Rock Gecko",
+       "Abd Al Kuri Skink",
+       "Abd Al-Kuri Desert Lizard"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 223,
+      "picks": [
+       "Adder",
+       "African chameleon",
+       "African fat-tailed gecko",
+       "African Gecko",
+       "African rock python",
+       "African spurred tortoise",
+       "Agama",
+       "Aldabra giant tortoise",
+       "Alligator lizard",
+       "Alligator snapping turtle"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Anaconda",
+       "Black mamba",
+       "Boa",
+       "Boa constrictor",
+       "Chameleon",
+       "Cobra",
+       "Garter snake",
+       "Gecko",
+       "Komodo dragon",
+       "Mamba"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Alligator",
+       "Bearded dragon",
+       "Crocodile",
+       "Iguana",
+       "Lizard",
+       "Snake",
+       "Tortoise"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a series with at least three movies (1000+ imdb votes)",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 884,
+      "picks": [
+       "10 Days of a Good Man",
+       "11/11/11",
+       "12 Rounds",
+       "13 Cameras",
+       "1920",
+       "1981 / 1987 / 1991 (Ricardo Trogi)",
+       "2000, Seen By...",
+       "2001 Maniacs",
+       "20th Century Boys",
+       "7 Dwarves"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 365,
+      "picks": [
+       "[REC]",
+       "101 Dalmatians",
+       "28 Days Later",
+       "3 Ninjas",
+       "365 Days",
+       "A Better Tomorrow",
+       "A Christmas Prince",
+       "A Christmas Story",
+       "A Cinderella Story",
+       "A Quiet Place"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 79,
+      "picks": [
+       "A Nightmare on Elm Street",
+       "Alien",
+       "Alvin and the Chipmunks",
+       "Ant-Man",
+       "Austin Powers",
+       "Avatar",
+       "Avengers",
+       "Back to the Future",
+       "Bad Boys",
+       "Batman"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Fast & Furious",
+       "Harry Potter",
+       "James Bond",
+       "Jurassic Park",
+       "Marvel Cinematic Universe",
+       "Star Wars",
+       "The Hunger Games",
+       "The Lord of the Rings"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something from the human body that a living person can donate to another person",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 50,
+      "picks": [
+       "Abdominal wall tissue",
+       "Amniotic fluid",
+       "Amniotic membrane",
+       "Cardiac stem cells",
+       "Chorion",
+       "Colostrum",
+       "Convalescent plasma",
+       "Cord blood",
+       "Cryoprecipitate",
+       "Decidual stromal cells"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 37,
+      "picks": [
+       "Adrenal gland",
+       "Antibodies",
+       "Artery",
+       "Bone",
+       "Breast milk",
+       "Cartilage",
+       "Collagen",
+       "Cornea",
+       "Embryos",
+       "Fat"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 7,
+      "picks": [
+       "Bone marrow",
+       "Eggs",
+       "Hair",
+       "Heart",
+       "Liver",
+       "Lung"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Blood",
+       "Kidney"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a clothing retailer with stores in more than one country",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 2101,
+      "picks": [
+       "#FR2",
+       "1.2.3",
+       "10 Corso Como",
+       "12 Storeez",
+       "23区",
+       "2XU",
+       "3.1 Phillip Lim",
+       "361 Degrees",
+       "45R",
+       "4F"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 317,
+      "picks": [
+       "& Other Stories",
+       "2nd Street",
+       "5.11 Tactical",
+       "7 For All Mankind",
+       "A Bathing Ape",
+       "A.P.C.",
+       "Acne Studios",
+       "Agent Provocateur",
+       "Aldo",
+       "Alexander McQueen"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 63,
+      "picks": [
+       "Aerie",
+       "Aéropostale",
+       "American Eagle",
+       "Anthropologie",
+       "Aritzia",
+       "Balenciaga",
+       "Banana Republic",
+       "Brandy Melville",
+       "Burberry",
+       "Calvin Klein"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Abercrombie & Fitch",
+       "Adidas",
+       "Gap"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a body of water that touches at least two countries",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 12136,
+      "picks": [
+       "'Adwagar re Dabba",
+       "'Ayyouha",
+       "'Matalane River",
+       "‘Ounḏa ’Atoûte",
+       "'Ounḏoulli",
+       "(( Beil-Bach ))",
+       "(( Hirsch-Bach ))",
+       "A Corga da Cabana Vella",
+       "A Corga da Cuba",
+       "A Corga da Lapa da Baraceira"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 139,
+      "picks": [
+       "Adriatic Sea",
+       "Aegean Sea",
+       "Amu Darya",
+       "Amur River",
+       "Andaman Sea",
+       "Arabian Sea",
+       "Aral Sea",
+       "Bab-el-Mandeb",
+       "Baffin Bay",
+       "Barents Sea"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 37,
+      "picks": [
+       "Amazon River",
+       "Arctic Ocean",
+       "Baltic Sea",
+       "Bering Strait",
+       "Black Sea",
+       "Caribbean Sea",
+       "Caspian Sea",
+       "Colorado River",
+       "Congo River",
+       "Danube"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Atlantic Ocean",
+       "Gulf of Mexico",
+       "Mediterranean Sea"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a device a smartphone can do the job of",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 662,
+      "picks": [
+       "24-hour clock",
+       "360 camera",
+       "3D camera",
+       "3D scanner",
+       "3D television",
+       "Access fob",
+       "Accordion",
+       "Accounting machine",
+       "Aerial camera",
+       "AI assistant device"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 180,
+      "picks": [
+       "8-track player",
+       "Abacus",
+       "Action camera",
+       "Adding machine",
+       "Air horn",
+       "Altimeter",
+       "Analog clock",
+       "Analog watch",
+       "Answering machine",
+       "Arcade machine"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Clock",
+       "Compass",
+       "Computer",
+       "Digital camera",
+       "MP3 player",
+       "Radio",
+       "Stopwatch",
+       "Telephone",
+       "Television",
+       "Timer"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 5,
+      "picks": [
+       "Alarm clock",
+       "Calculator",
+       "Camera",
+       "Flashlight"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a person who has appeared on a banknote or coin issued for everyday use",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 5384,
+      "picks": [
+       "A. H. Tammsaare",
+       "Aasmund Olavsson Vinje",
+       "Abai Qunanbaiuly",
+       "Abar-Basi",
+       "Abbé Pierre",
+       "Abd al-Malik ibn Marwan",
+       "Abdagases I",
+       "Abdagases II",
+       "Abdissares",
+       "Abdón Calderón"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 289,
+      "picks": [
+       "Abdullah II of Jordan",
+       "Adam Smith",
+       "Alan Turing",
+       "Albert Einstein",
+       "Albert II of Monaco",
+       "Alexander Fleming",
+       "Alexander the Great",
+       "Alfred the Great",
+       "Andrew Johnson",
+       "Anna May Wong"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 13,
+      "picks": [
+       "Alexander Hamilton",
+       "Andrew Jackson",
+       "Charles III",
+       "Elizabeth II",
+       "Franklin D. Roosevelt",
+       "John F. Kennedy",
+       "Mahatma Gandhi",
+       "Mao Zedong",
+       "Nelson Mandela",
+       "Sacagawea"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Abraham Lincoln",
+       "Benjamin Franklin",
+       "George Washington",
+       "Thomas Jefferson"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 136,
   "date": "2026-11-28",
   "prompts": [
