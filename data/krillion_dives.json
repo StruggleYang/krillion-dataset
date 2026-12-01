@@ -1,5 +1,491 @@
 [
  {
+  "n": 138,
+  "date": "2026-11-30",
+  "prompts": [
+   {
+    "q": "Name a country ending in -ia",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 7,
+      "picks": [
+       "Czechia",
+       "Gambia",
+       "Liberia",
+       "Mauritania",
+       "Micronesia",
+       "North Macedonia"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 17,
+      "picks": [
+       "Algeria",
+       "Cambodia",
+       "Croatia",
+       "Estonia",
+       "Ethiopia",
+       "Georgia",
+       "Latvia",
+       "Lithuania",
+       "Namibia",
+       "Saudi Arabia"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 12,
+      "picks": [
+       "Albania",
+       "Armenia",
+       "Austria",
+       "Bolivia",
+       "Bosnia and Herzegovina",
+       "Bulgaria",
+       "Colombia",
+       "Indonesia",
+       "Malaysia",
+       "Mongolia"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Australia",
+       "India"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a bone or joint in the human body",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 639,
+      "picks": [
+       "Accessory bone",
+       "Accessory bones of the skull",
+       "Accessory bones of the thorax",
+       "Accessory carpal bones",
+       "Accessory navicular",
+       "Accessory navicular synchondrosis",
+       "Accessory ossicle of the anterior arch of the atlas",
+       "Accessory sacroiliac joint",
+       "Accessory tympanic plate ossicle",
+       "Amphiarthrosis"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 79,
+      "picks": [
+       "Acromioclavicular joint",
+       "Appendicular skeleton",
+       "Atlas (C1)",
+       "Axial skeleton",
+       "Ball-and-socket joint",
+       "Bones of the forearm",
+       "Bones of the lower limb",
+       "Bones of the upper limb",
+       "Calcaneus",
+       "Cervical vertebrae"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 29,
+      "picks": [
+       "Carpals",
+       "Clavicle",
+       "Coccyx",
+       "Cranium",
+       "Fibula",
+       "Hip bone",
+       "Hip joint",
+       "Humerus",
+       "Incus",
+       "Knuckle"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 6,
+      "picks": [
+       "Ankle",
+       "Elbow",
+       "Femur",
+       "Knee",
+       "Rib"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something used to do laundry",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 432,
+      "picks": [
+       "Acetone",
+       "Air conditioner",
+       "Airing cupboard",
+       "Alginate bag",
+       "Alum",
+       "Aluminum foil",
+       "Ammonia",
+       "Anti-redeposition agent",
+       "Antichlor",
+       "Apron"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 129,
+      "picks": [
+       "Anti-static spray",
+       "Baby wipes",
+       "Bathtub",
+       "Bleach pen",
+       "Body wash",
+       "Borax",
+       "Care label",
+       "Castile soap",
+       "Change machine",
+       "Clothes brush"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 21,
+      "picks": [
+       "Baking soda",
+       "Bleach",
+       "Bucket",
+       "Clean cloth",
+       "Clothes hanger",
+       "Clothesline",
+       "Clothespins",
+       "Dryer sheets",
+       "Drying rack",
+       "Fabric softener"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 3,
+      "picks": [
+       "Dryer",
+       "Laundry detergent"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a supply or product meant for pets",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 1808,
+      "picks": [
+       "A-frame",
+       "A-frame stride regulator",
+       "Acacia gum",
+       "Acmella",
+       "Acorus",
+       "Acriflavine",
+       "Acrylic cement",
+       "Acrylic scratch remover",
+       "Actinic light",
+       "Activated carbon"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 352,
+      "picks": [
+       "Activity tracker",
+       "Agility equipment",
+       "Air pump",
+       "Air stone",
+       "AirTag holder",
+       "Alfalfa hay",
+       "Algae scraper",
+       "Allergy medication",
+       "Ant farm",
+       "Anti-chew spray"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 46,
+      "picks": [
+       "Aquarium",
+       "Ball",
+       "Bird seed",
+       "Bone",
+       "Cage",
+       "Cat tree",
+       "Catnip",
+       "Chew",
+       "Chew toy",
+       "Cone"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 8,
+      "picks": [
+       "Bowl",
+       "Cat litter",
+       "Collar",
+       "Leash",
+       "Litter box",
+       "Pet food",
+       "Pet toy"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a surgery or procedure people get for cosmetic reasons",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 1432,
+      "picks": [
+       "3D cheekbone rotation",
+       "5-FU scar injections",
+       "8-point lift",
+       "Abbe flap",
+       "Abdominal etching",
+       "Abdominal implants",
+       "Abdominal wall reconstruction",
+       "AbEX abdominal contouring",
+       "Accelerated orthodontics",
+       "Accessory breast tissue removal"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 203,
+      "picks": [
+       "Abdominal liposuction",
+       "Acne extraction",
+       "Acne scar treatment",
+       "Arm lengthening",
+       "Arm lift",
+       "Arm liposuction",
+       "Augmentation mastopexy",
+       "Back liposuction",
+       "BBL reversal",
+       "Beard transplant"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 18,
+      "picks": [
+       "Belly button piercing",
+       "Braces",
+       "Brazilian butt lift",
+       "Breast reduction",
+       "Ear piercing",
+       "Eyebrow piercing",
+       "Facelift",
+       "Hair transplant",
+       "Laser hair removal",
+       "Limb lengthening"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 4,
+      "picks": [
+       "Botox",
+       "Breast augmentation",
+       "Liposuction"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name a part of a musical instrument",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 5510,
+      "picks": [
+       "'Cello Celeste",
+       "'Cello Diapason",
+       "'Cello Violin",
+       "'Cello-Dolce",
+       "13-pin connector",
+       "4-foot bridge",
+       "4-foot hitchpin rail",
+       "A-440 oscillator",
+       "A-440 switch",
+       "A-flat/A trill key"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 220,
+      "picks": [
+       "Action",
+       "Antenna",
+       "Arpeggiator",
+       "Back",
+       "Bag",
+       "Ball end",
+       "Bar",
+       "Baroque bow",
+       "Barrel",
+       "Base"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 28,
+      "picks": [
+       "Bass drum",
+       "Bell",
+       "Body",
+       "Bow",
+       "Bridge",
+       "Cymbal",
+       "Drum",
+       "Drumsticks",
+       "Fingerboard",
+       "Fret"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 2,
+      "picks": [
+       "Key"
+      ]
+     }
+    ]
+   },
+   {
+    "q": "Name something a weather forecast predicts",
+    "accepted": null,
+    "tiers": [
+     {
+      "name": "One in a Krillion",
+      "count": 1,
+      "picks": []
+     },
+     {
+      "name": "Deep cut",
+      "count": 1197,
+      "picks": [
+       "1-hour fuel moisture",
+       "10-hour fuel moisture",
+       "100-hour fuel moisture",
+       "1000-hour fuel moisture",
+       "20-foot winds",
+       "Abnormally high tides",
+       "Absolute humidity",
+       "Acacia pollen",
+       "AccuLumen Brightness Index",
+       "Accumulated cyclone energy"
+      ]
+     },
+     {
+      "name": "Rare",
+      "count": 191,
+      "picks": [
+       "Air pressure",
+       "Alberta clipper",
+       "Allergy index",
+       "Arctic outbreak",
+       "Atmospheric river",
+       "Aurora",
+       "Avalanche danger",
+       "Beach and pool index",
+       "Black ice",
+       "Blowing snow"
+      ]
+     },
+     {
+      "name": "Schooler",
+      "count": 31,
+      "picks": [
+       "Air quality index",
+       "Blizzard",
+       "Chance of precipitation",
+       "Clear skies",
+       "Cold",
+       "Drizzle",
+       "Drought",
+       "Feels-like temperature",
+       "Flood",
+       "Fog"
+      ]
+     },
+     {
+      "name": "Plankton",
+      "count": 9,
+      "picks": [
+       "Cloud cover",
+       "Humidity",
+       "Hurricane",
+       "Rain",
+       "Snow",
+       "Sunshine",
+       "Temperature",
+       "Thunderstorms",
+       "Wind"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "n": 137,
   "date": "2026-11-29",
   "prompts": [
